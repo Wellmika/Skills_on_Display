@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills on Display</title>
+    <style>
+        :root {
+            --card_width: 250px;
+            --card_border_radius: 16px;
+            --row_increment: 10px;
+            --card_small: 26;
+            --card_medium: 33;
+            --card_large: 45;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: transparent;
+        }
+
+        .pin_container {
+            margin: 0;
+            padding: 0;
+            width: 80vw;
+            position: absolute;
+            left: 55%;
+            transform: translateX(-50%);
+
+            display: grid;
+            grid-template-columns: repeat(auto-fill, var(--card_width));
+            grid-auto-rows: var(--row_increment);
+            justify-content: center;
+
+            background-color: transparent;
+        }
+
+        .card {
+            padding: 0px;
+            margin: 15px 10px;
+            border-radius: var(--card_border_radius);
+
+            background-color: red;
+        }
+
+        .card_small {
+            grid-row-end: span var(--card_small);
+        }
+
+        .card_medium {
+            grid-row-end: span var(--card_medium);
+        }
+
+        .card_large {
+            grid-row-end: span var(--card_large);
+        }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiko:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div id="logo">
+            <img src="images/SoD_logo.svg" alt="Skills on Display">
+        </div>
+        <div id="busca">
+            <input type="text" id="txtbusca" placeholder="Pesquisar...">
+            <img src="images/Ícones/Botão Pesquisar.svg" id="btnbusca" alt="Buscar">
+        </div>
+
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html" class="iconerosa"><img
+                                src="images/Ícones/Início.svg">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="notificacoes.html" class="iconeazul"><img
+                                src="images/Ícones/Notificações.svg">Notificações</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="perfil.html" class="iconeamarelo"><img
+                                src="images/Ícones/Perfil.svg">Perfil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mensagens.html" class="iconerosa"><img
+                                src="images/Ícones/Mensagens.svg">Mensagens</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="postar.html" class="iconeazul"><img
+                                src="images/Ícones/Postar.svg">Postar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="meusposts" class="iconeamarelo"><img
+                                src="images/Ícones/Meus_Posts.svg">Meus Posts</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="minhagaleria" class="iconerosa"><img
+                                src="images/Ícones/Minha_Galeria.svg">Minha Galeria</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="pin_container">
+        <div class="card card_small"></div>
+        <div class="card card_medium"></div>
+        <div class="card card_large"></div>
+        <div class="card card_small"></div>
+        <div class="card card_medium"></div>
+        <div class="card card_large"></div>
+        <div class="card card_small"></div>
+        <div class="card card_medium"></div>
+        <div class="card card_large"></div>
+        <div class="card card_small"></div>
+        <div class="card card_medium"></div>
+        <div class="card card_large"></div>
+        <div class="card card_small"></div>
+        <div class="card card_medium"></div>
+        <div class="card card_large"></div>
+        <div class="card card_small"></div>
+        <div class="card card_medium"></div>
+        <div class="card card_large"></div>
+        <div class="card card_small"></div>
+        <div class="card card_medium"></div>
+        <div class="card card_large"></div>
+        <div class="card card_small"></div>
+        <div class="card card_medium"></div>
+        <div class="card card_large"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
